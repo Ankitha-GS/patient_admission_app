@@ -1,4 +1,4 @@
-# Wardroom: Patient Admission Management
+# Patient Admission Management
 
 A ward board for hospital staff to admit, track, edit, discharge and remove patients.
 
