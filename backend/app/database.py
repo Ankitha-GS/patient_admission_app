@@ -11,8 +11,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Production -> Postgres (DATABASE_URL). Local -> a SQLite file that survives restarts.
 DATABASE_URL = os.getenv("DATABASE_URL") or f"sqlite:///{BASE_DIR / 'patients.db'}"
-if DATABASE_URL.startswith("postgres://"):  # some providers still use the old prefix
-    DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql://", 1)
+# Always use the psycopg2 driver we install (SQLAlchemy 2.1 would otherwise look for "psycopg").
+for prefix in ("postgres://", "postgresql://"):
+    if DATABASE_URL.startswith(prefix):
+        DATABASE_URL = "postgresql+psycopg2://" + DATABASE_URL[len(prefix):]
+        break
 
 connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite") else {}
 
