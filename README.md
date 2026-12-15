@@ -3,14 +3,6 @@
 A ward board for hospital staff to admit, track, edit, discharge and remove patients.
 
 **Live app:** https://patient-admission-app-sandy.vercel.app/
-**API:** https://patient-admission-app-o2h7.onrender.com/ (interactive docs at `/docs`)
-
-> The API runs on a free host that sleeps when idle. If the first load is slow, wait up to a minute for it to wake up.
-
-## Screenshots
-
-
-
 
 ## Tech stack
 
