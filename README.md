@@ -2,18 +2,15 @@
 
 A ward board for hospital staff to admit, track, edit, discharge and remove patients.
 
-**Live app:** https://YOUR-APP.vercel.app
-**API:** https://YOUR-API.onrender.com (interactive docs at `/docs`)
-**Repo:** https://github.com/YOUR-USERNAME/wardroom
+**Live app:** https://patient-admission-app-sandy.vercel.app/
+**API:** https://patient-admission-app-o2h7.onrender.com/(interactive docs at `/docs`)
 
 > The API runs on a free host that sleeps when idle. If the first load is slow, wait up to a minute for it to wake up.
 
 ## Screenshots
 
-| Light theme | Dark theme |
-| --- | --- |
-| ![Light](screenshots/light.png) | ![Dark](screenshots/dark.png) |
-| ![Mobile](screenshots/mobile.png) | ![Form](screenshots/form.png) |
+
+
 
 ## Tech stack
 
